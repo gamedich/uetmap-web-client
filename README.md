@@ -2,7 +2,6 @@
 
 > Публичный легковесный веб-клиент интерактивной карты городского электротранспорта (трамваи и троллейбусы) города Ульяновска.
 
-[![Production Status](https://img.shields.io/badge/status-live%20production-emerald.svg)](https://uet-map.ru/)
 [![Platform](https://img.shields.io/badge/platform-Web%20%7C%20PWA-blue.svg)](https://uet-map.ru/)
 [![Mapping](https://img.shields.io/badge/mapping-Leaflet%201.9-orange.svg)](https://leafletjs.com/)
 
